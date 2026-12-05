@@ -1,0 +1,22 @@
+{
+  "name": "afterglowmobile",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "expo": "~59.0.0-canary-20261127212423-7d73b0a5db5929e44ff85806b12f925fcf7b731c",
+    "expo-status-bar": "~59.0.0-canary-20261127212423-7d73b0a5db5929e44ff85806b12f925fcf7b731c",
+    "react": "19.3.0",
+    "react-native": "0.89.0-rc.3"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "private": true
+}
