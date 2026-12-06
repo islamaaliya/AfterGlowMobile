@@ -1,17 +1,23 @@
 {
   "expo": {
-    "name": "AfterGlowMobile",
-    "slug": "AfterGlowMobile",
+    "name": "AfterGlow",
+    "slug": "afterglow-mobile",
+    "scheme": "afterglow",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router", "expo-system-ui"],
     "ios": {
       "supportsTablet": true
     },
     "android": {
+      "package": "com.islamaaliya.afterglow",
+      "permissions": [],
+      "blockedPermissions": ["android.permission.RECORD_AUDIO", "android.permission.SYSTEM_ALERT_WINDOW"],
+      "allowBackup": false,
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#f7f4ef",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -19,6 +25,8 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
+      "bundler": "metro",
+      "output": "static",
       "favicon": "./assets/favicon.png"
     }
   }
